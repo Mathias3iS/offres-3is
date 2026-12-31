@@ -1,6 +1,57 @@
 {
-  "maj": "2026-12-30",
+  "maj": "2026-12-31",
   "offres": [
+    {
+      "id": "447b15ca3b358155",
+      "titre": "QA tester — recette des builds chez un éditeur de jeux de stratégie (100 % télétravail)",
+      "entreprise": "Firesquid",
+      "ville": "100 % télétravail — convention signée avec l'entité française Lightbulb Crew",
+      "region": "Télétravail",
+      "filiere": [
+        "Jeu vidéo"
+      ],
+      "type": "stage",
+      "date": "2026-12-29",
+      "ajoutee": "2026-12-31",
+      "lien": "https://emploi.afjv.com/emploi-jeux-video/STES2369-29277",
+      "resume": "Éditeur indépendant de jeux de stratégie et de tactique. Stage de QA tester : travail avec l'équipe de production éditoriale, et parfois avec les studios partenaires, pour évaluer l'état des builds avant leur sortie publique. Un QA tester principal assure le mentorat tout au long du stage. Stage de 6 mois à 100 % en télétravail, début fin février 2027, gratifié au minimum légal (4,50 € de l'heure), convention de stage signée avec l'entité française du groupe. L'expérience des outils de suivi de bugs (Jira, Trello, Mantis, Notion) est un atout.",
+      "alerte": "⚠️ Candidature en anglais, via le formulaire de l'annonce : CV plus une lettre répondant aux cinq questions posées. Le mail ci-dessous sert de base à traduire et à adapter à ces questions.",
+      "mail": "Objet : Candidature stage QA tester — Firesquid — février 2027\n\nBonjour,\n\nJe suis [Prénom NOM], étudiant·e en [année] à 3iS Avignon en Jeu vidéo, et je candidate à votre stage de QA tester à partir de fin février 2027.\n\n[Écris ici une ou deux phrases sur Firesquid : un jeu de leur catalogue auquel tu as joué, ce que tu as remarqué de leur ligne éditoriale, pourquoi la stratégie et la tactique t'intéressent. C'est la seule partie du mail qui te distinguera — ne la laisse pas vide.]\n\nCôté méthode : je sais rejouer un build de façon systématique, isoler un bug, écrire un rapport reproductible et le suivre dans un outil de ticketing (Jira, Trello ou Notion). Sur Unity et Unreal, je comprends assez le fonctionnement interne d'un jeu pour décrire précisément où quelque chose casse. Mes projets : [lien de ton portfolio].\n\nSi un engagement plus long vous intéresse, ce poste peut aussi se faire en alternance via votre entité française : je reste un an dans l'équipe, le coût est largement pris en charge par l'OPCO, et le rythme école/entreprise se cale sur vos cycles de sortie.\n\nJe suis disponible à partir du [date] et à l'aise pour travailler en anglais. Merci pour votre lecture.\n\n[Prénom NOM] — [téléphone] — [email]"
+    },
+    {
+      "id": "447b15ca3b35814a",
+      "titre": "Assistant·e plateau et électro — studio de tournage de 350 m²",
+      "entreprise": "Wissiz Production — Studio Canopy",
+      "ville": "Villejuif (94)",
+      "region": "Région parisienne",
+      "filiere": [
+        "Cinéma & Audiovisuel"
+      ],
+      "type": "stage",
+      "date": "2026-12-29",
+      "ajoutee": "2026-12-31",
+      "lien": "https://www.profilculture.com/annonce/assistant-plateau-elec-504161.html",
+      "resume": "Studio de tournage de 350 m² à Villejuif, exploité par Wissiz Production. En appui de l'équipe technique : gestion, rangement et inventaire du matériel audiovisuel, éclairage et accessoires. Préparation et installation des dispositifs techniques avant tournage, montage et démontage lumière. Assistance aux équipes sur le plateau pendant les prises. Entretien et organisation du studio au quotidien. Poste très concret pour un profil Image ou technique tournage qui veut apprendre le plateau de l'intérieur. Début dès que possible.",
+      "alerte": "⚠️ La durée du stage n'est pas précisée dans l'annonce : à confirmer avec la structure avant de monter la convention.",
+      "mail": "Objet : Candidature stage — Assistant·e plateau / électro — Studio Canopy\n\nBonjour,\n\nJe suis [Prénom NOM], étudiant·e en [année] à 3iS Avignon en Cinéma & Audiovisuel, et je vous écris au sujet de votre stage d'assistant·e plateau / électro au Studio Canopy.\n\n[Écris ici une ou deux phrases sur le Studio Canopy : un tournage, un projet ou une façon de travailler que tu as repérés chez eux et qui te donnent envie d'y être. C'est la seule partie du mail que personne d'autre n'écrira à ta place — ne la saute pas.]\n\nÀ l'école, je prépare et vérifie le matériel caméra et lumière avant chaque tournage, je câble et installe les dispositifs d'éclairage, et j'assiste les équipes pendant les prises. Le montage et le démontage du plateau, l'inventaire et le petit entretien du parc font partie de mon quotidien. Vous trouverez mes travaux ici : [lien de ton portfolio].\n\nSi vous cherchez quelqu'un sur la durée, ce poste peut aussi se faire en alternance : je reste un an au studio, le coût est largement pris en charge par votre OPCO, et le rythme école/entreprise s'adapte à vos périodes de tournage. Mon école peut vous détailler le montage en quelques minutes.\n\nJe suis disponible à partir du [date] et je peux passer voir le studio quand vous le souhaitez. Merci pour votre lecture.\n\n[Prénom NOM] — [téléphone] — [email]"
+    },
+    {
+      "id": "447b15ca3b3581f4",
+      "titre": "Assistant·e communication et montage de teasers vidéo — salle de spectacles",
+      "entreprise": "Radiant-Bellevue",
+      "ville": "Caluire-et-Cuire (69)",
+      "region": "Auvergne-Rhône-Alpes",
+      "filiere": [
+        "Cinéma & Audiovisuel"
+      ],
+      "type": "stage",
+      "date": "2026-12-29",
+      "ajoutee": "2026-12-31",
+      "lien": "https://www.profilculture.com/annonce/assistant-communication-504159.html",
+      "resume": "Salle de spectacles pluridisciplinaire de 600 à 2 500 places à Caluire-et-Cuire, aux portes de Lyon. En appui de la responsable de communication : conception et montage de teasers vidéo pour annoncer les spectacles de la saison, création de supports de communication selon la charte graphique, community management, rédaction de newsletters, mise à jour des bases de données presse et administration du site web. Bon terrain pour qui veut monter du format court sur du spectacle vivant. Début février ou mars 2027.",
+      "alerte": "⚠️ Intitulé « communication » : le montage vidéo est une partie des missions, pas la totalité. Durée du stage non précisée dans l'annonce.",
+      "mail": "Objet : Candidature stage — Assistant·e communication et montage vidéo — Radiant-Bellevue\n\nBonjour,\n\nJe suis [Prénom NOM], étudiant·e en [année] à 3iS Avignon en Cinéma & Audiovisuel, et je souhaite candidater à votre stage d'assistant·e communication, pour sa partie montage de teasers.\n\n[Écris ici une ou deux phrases sur le Radiant-Bellevue : un spectacle de la saison, un artiste programmé, la salle elle-même. Dis pourquoi tu as envie de filmer et de monter pour eux plutôt que pour une autre structure — c'est ce qui fera la différence.]\n\nCe que je sais faire : tourner léger en captation de spectacle et en coulisses, dérusher, et monter des formats courts rythmés pour les réseaux (sous-titres, habillage, respect d'une charte). J'ai l'habitude de livrer vite sur des délais de communication. Mes travaux sont visibles ici : [lien de ton portfolio].\n\nSi la durée vous intéresse, ce poste peut aussi se faire en alternance : je reste un an avec vous, le coût est largement pris en charge par votre OPCO, et le rythme école/entreprise se cale sur votre saison. Mon école peut vous expliquer le montage très simplement.\n\nJe suis disponible à partir du [date]. Merci de l'attention portée à ma candidature.\n\n[Prénom NOM] — [téléphone] — [email]"
+    },
     {
       "id": "445b15ca3b35817d",
       "titre": "Stagiaire son — studio d'enregistrement SSL et plateau de 400 m² (Brignoles, juin-juillet)",
@@ -83,6 +134,40 @@
       "lien": "mailto:lesfilms.decoline@gmail.com?subject=Candidature%20-%20chef%20electro%20-%20La%20Pri%C3%A8re",
       "resume": "Huis clos dans les années 1950 : Suzanne, enceinte de son troisième enfant, reçoit un appel tard le soir ; son mari rentre tard, le vinyle tourne en boucle. Le·la chef·fe électro installe et règle l'éclairage, assure la distribution électrique et la sécurité du matériel, en lien avec le·la chef·fe op. Vrai travail sur la lumière. Tournage de nuit en février / mars 2027 dans la Drôme. Déplacements et repas défrayés.",
       "alerte": "⚠️ Tournage de nuit. Dates exactes non communiquées."
+    },
+    {
+      "id": "447b15ca3b3581ce",
+      "titre": "Assistant·e booking et diffusion — accompagnement d'artistes chorégraphiques",
+      "entreprise": "Oma production",
+      "ville": "Paris 10e (75)",
+      "region": "Région parisienne",
+      "filiere": [
+        "Production"
+      ],
+      "type": "stage",
+      "date": "2026-12-28",
+      "ajoutee": "2026-12-31",
+      "lien": "https://www.profilculture.com/annonce/assistant-booking-diffusion-504141.html",
+      "resume": "Structure parisienne qui accompagne des artistes chorégraphiques, dont la compagnie Pernette. Côté diffusion : envoi des invitations aux spectacles en tournée, suivi des demandes professionnelles, prospection de lieux, mise à jour de la base de données et des calendriers de tournée. Côté production : préparation des candidatures aux appels à projets et des devis pour les dates de diffusion, aux côtés de l'attachée de production. Côté communication : newsletters, contenus réseaux sociaux et mise à jour du site. Stage de 6 mois à partir du 1er février 2027, 4,50 € de l'heure.",
+      "alerte": "⚠️ Entretiens annoncés la semaine du 18 ou du 25 janvier 2027 : candidater avant la mi-janvier.",
+      "mail": "Objet : Candidature stage — Assistant·e booking et diffusion — Oma production\n\nBonjour,\n\nJe suis [Prénom NOM], étudiant·e en [année] à 3iS Avignon en Production, et je candidate à votre stage d'assistant·e booking et diffusion à partir de février 2027.\n\n[Écris ici une ou deux phrases sur Oma production ou sur la compagnie Pernette : une pièce que tu as vue, un aspect de leur accompagnement d'artistes qui t'intéresse. Deux phrases sincères valent mieux qu'un paragraphe recopié de leur site.]\n\nCe que j'apporte : le suivi de calendriers de tournée et de bases de contacts, la préparation de devis et de dossiers de candidature à des appels à projets, et la rédaction de newsletters et de contenus réseaux. Je travaille déjà sur des contrats de cession et des plannings de diffusion dans le cadre de ma formation. Mon dossier : [lien de ton portfolio].\n\nSi la durée vous intéresse, ce poste peut aussi se faire en alternance : je reste un an, le coût est largement pris en charge par votre OPCO, et le rythme école/entreprise se cale sur vos périodes de diffusion. Mon école peut vous le détailler rapidement.\n\nJe suis disponible à partir du [date] et reste joignable pour un échange. Merci pour votre attention.\n\n[Prénom NOM] — [téléphone] — [email]"
+    },
+    {
+      "id": "447b15ca3b3581ad",
+      "titre": "Assistant·e de production — spectacles et tournées",
+      "entreprise": "uGo&Play",
+      "ville": "Paris 11e (75)",
+      "region": "Région parisienne",
+      "filiere": [
+        "Production"
+      ],
+      "type": "stage",
+      "date": "2026-12-28",
+      "ajoutee": "2026-12-31",
+      "lien": "https://www.profilculture.com/annonce/assistant-production-504136.html",
+      "resume": "Société de production de spectacles fondée en 2012, basée à Paris 11e. Coordination logistique des équipes artistiques et techniques : déplacements, hébergements, transports et suivi des réservations. Préparation des productions et des tournées : feuilles de route, plannings, listings d'équipes. Suivi administratif sur les outils internes (Orféo) et les annuaires de prestataires. Suivi opérationnel des spectacles (documents d'accueil, billetterie) et suivi budgétaire sur les matrices de budgets. Gratification 693 € par mois, début au plus tôt.",
+      "alerte": "⚠️ La durée du stage n'est pas précisée dans l'annonce : à confirmer avant de monter la convention.",
+      "mail": "Objet : Candidature stage — Assistant·e de production — uGo&Play\n\nBonjour,\n\nJe suis [Prénom NOM], étudiant·e en [année] à 3iS Avignon en Production, et je vous adresse ma candidature pour le poste d'assistant·e de production.\n\n[Écris ici une ou deux phrases sur uGo&Play : un spectacle, une tournée ou un artiste de leur catalogue que tu connais, et ce que tu as envie d'apprendre chez eux en particulier. C'est la seule partie du mail qui te distinguera vraiment.]\n\nSur les projets de l'école, je construis des feuilles de route et des plannings d'équipe, je gère les réservations de transport et d'hébergement, j'établis les listings et les documents d'accueil, et je tiens les tableaux de suivi budgétaire. Je suis à l'aise avec les contrats de cession et les plannings qui bougent la veille. Mon dossier est ici : [lien de ton portfolio].\n\nSi vous avez besoin de quelqu'un sur une année entière, ce poste peut se faire en alternance : le coût est largement pris en charge par votre OPCO, et le rythme école/entreprise s'adapte aux périodes de tournée. Mon école vous détaille le montage en un appel.\n\nJe suis disponible à partir du [date] et serais heureux·se d'en parler avec vous. Merci pour votre lecture.\n\n[Prénom NOM] — [téléphone] — [email]"
     },
     {
       "id": "446b15ca3b3581af",
@@ -385,6 +470,24 @@
       "mail": "Objet : Candidature stage communication Ciné Plein Air Marseille — [Prénom NOM], 3iS Avignon\n\nBonjour,\n\nJe suis [Prénom NOM], étudiant·e en [année] à 3iS Avignon, en filière image et montage. Votre offre de stage d'assistant·e communication sur le Ciné Plein Air Marseille m'intéresse beaucoup, et je vous propose ma candidature pour la période de mi-mars à mi-septembre 2027.\n\n[Écris ici une phrase sur Les Écrans du Sud ou le Ciné Plein Air : une séance ou un lieu que tu connais, ce que représente pour toi le cinéma en plein air à Marseille. C'est la seule partie du mail qui te distinguera des autres candidatures, elle doit venir de toi.]\n\nJe suis formé·e à la captation légère en conditions réelles : cadre, réglages en lumière changeante et fin de journée, prise de son d'ambiance, puis dérushage, sélection et montage de formats courts pour Instagram et TikTok. Couvrir des séances en extérieur, avec du public et un planning serré, est exactement le type de terrain sur lequel je veux travailler. Mes réalisations sont ici : [lien de ton portfolio].\n\nSi l'activité le justifie au-delà du festival, ce stage pourrait se poursuivre en alternance : je reste un an dans l'association pour couvrir la préparation comme l'édition suivante, le coût est largement pris en charge par les aides à l'apprentissage, et le rythme école / entreprise se cale sur vos temps forts. Le service Relations Entreprises de 3iS peut vous en détailler le fonctionnement.\n\nJe reste à votre disposition pour un échange.\n\nCordialement,\n[Prénom NOM] — [téléphone] — [email]"
     },
     {
+      "id": "447b15ca3b358170",
+      "titre": "Vidéaste en apprentissage — tournage et montage de contenus pour les réseaux",
+      "entreprise": "Netmedia Group",
+      "ville": "Boulogne-Billancourt (92)",
+      "region": "Région parisienne",
+      "filiere": [
+        "Cinéma & Audiovisuel",
+        "VFX & Post-production"
+      ],
+      "type": "alternance",
+      "date": "2026-12-22",
+      "ajoutee": "2026-12-31",
+      "lien": "https://www.hellowork.com/fr-fr/emplois/86743292.html",
+      "resume": "Contrat d'apprentissage de vidéaste chez un groupe de médias B2B, à Boulogne-Billancourt. Le poste couvre toute la chaîne : veille sur les tendances réseaux, écriture de scripts et préparation des tournages ; tournage d'interviews, de reportages et de capsules produits, en studio comme en extérieur ; puis montage, étalonnage, mixage son, sous-titrage et motion design simple. Déclinaison des vidéos en plusieurs formats (Reels, TikTok, Shorts, LinkedIn, YouTube), gestion et archivage des rushes, analyse des performances. Profil Bac+2 à Bac+5 audiovisuel, à l'aise en cadrage, lumière et son. Portfolio ou showreel apprécié.",
+      "alerte": "⚠️ Candidature à déposer sur le site du recruteur depuis l'annonce (création d'un compte demandée). Durée du contrat non précisée dans l'annonce.",
+      "mail": "Objet : Candidature en alternance — Vidéaste — Netmedia Group\n\nBonjour,\n\nJe suis [Prénom NOM], étudiant·e en [année] à 3iS Avignon en Cinéma & Audiovisuel, et je candidate à votre contrat d'apprentissage de vidéaste.\n\n[Écris ici une ou deux phrases sur Netmedia Group : un de leurs médias, un format vidéo qu'ils publient, ce que tu ferais différemment ou mieux. C'est la seule partie du mail que personne d'autre n'écrira à ta place.]\n\nJe suis autonome sur la chaîne complète : écriture et préparation, tournage en studio comme en extérieur (cadre, lumière, prise de son d'interview), puis montage, étalonnage, mixage et sous-titrage, avec des déclinaisons verticales pour les réseaux. Mon showreel est ici : [lien de ton portfolio].\n\nL'alternance est le format de mon année : je suis en entreprise l'essentiel du temps, le rythme école/entreprise s'adapte à vos périodes de production, et le coût du contrat est largement pris en charge par votre OPCO. Mon école se charge de tout le montage administratif.\n\nJe suis disponible à partir du [date]. Merci pour votre lecture, je reste joignable pour un échange.\n\n[Prénom NOM] — [téléphone] — [email]"
+    },
+    {
       "id": "441b15ca3b35810d",
       "titre": "Journalisme vidéo — captation et montage pour un média indépendant",
       "entreprise": "Sphères",
@@ -574,6 +677,23 @@
       "mail": "Objet : Candidature — stage assistant·e de coordination d'écriture, janvier 2027\n\nMadame, Monsieur,\n\nJe suis [Prénom NOM], étudiant·e en [année] de Production à 3iS Avignon, et je vous écris pour le stage d'assistant·e de coordination d'écriture que vous proposez à Sète à partir du 15 janvier 2027. Je recherche un stage conventionné de 6 mois, ce qui correspond exactement à la durée annoncée.\n\n[Écris ici une phrase personnelle sur Telsete et sur ce qui t'attire dans la fabrication d'une série quotidienne — c'est la seule partie du mail qui te distinguera des autres candidatures, ne la laisse pas vide.]\n\nAu cours de ma formation, j'ai appris à suivre un projet du scénario au tournage : lecture et dépouillement des textes, tenue des versions successives, plannings de tournage, feuilles de service et circulation de l'information entre l'écriture, la réalisation et les comédien·ne·s. Le travail de versionnage et de relais que décrit votre annonce est précisément ce que je souhaite approfondir.\n\n[Si tu as déjà travaillé sur un tournage de fiction, une série ou un format récurrent, cite-le ici en une phrase : le projet, ton poste et ce que tu y as suivi.]\n\nJe me permets d'ajouter une possibilité : si l'accompagnement d'un·e étudiant·e sur une année entière vous intéresse davantage, ce poste peut aussi se faire en contrat d'alternance. La personne reste douze mois au lieu de six, le coût pour la structure est largement pris en charge par l'OPCO, et le rythme école/entreprise s'adapte à vos périodes de tournage. Mon école peut vous expliquer le montage en quelques minutes.\n\nVous trouverez mon CV en pièce jointe et mes travaux ici : [lien de ton portfolio]. Je peux être disponible à partir du [date] et je reste à votre disposition pour un entretien.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations respectueuses.\n\n[Prénom NOM] — [téléphone] — [email]"
     },
     {
+      "id": "447b15ca3b358179",
+      "titre": "Régisseur·se son et lumière — salle de spectacle et événements d'une ville du littoral",
+      "entreprise": "Ville du Grau-du-Roi",
+      "ville": "Le Grau-du-Roi (30)",
+      "region": "Gard (30)",
+      "filiere": [
+        "Son"
+      ],
+      "type": "cdd",
+      "date": "2026-12-21",
+      "ajoutee": "2026-12-31",
+      "lien": "https://www.emploi-territorial.fr/offre/o030261221000125-regisseur-son-lumiere",
+      "resume": "Régie son et lumière des spectacles et événements de la Ville du Grau-du-Roi, à une heure et demie d'Avignon. Conception et supervision des dispositifs techniques, analyse des fiches techniques des compagnies et des groupes, contrôle et vérification du matériel son sur le terrain, entretien des installations de la salle, participation à la passation des marchés de prestations son, accueil des groupes et gestion des loges. Poste à pourvoir le 20 janvier 2027, à temps complet.",
+      "alerte": "⚠️ Profil confirmé : niveau BTS exigé, plus SSIAP1, CACES nacelle et habilitation électrique. Emploi permanent ouvert aux contractuels à titre dérogatoire (contrat de 3 ans maximum, renouvelable). Disponibilité soirs, week-ends et jours fériés.",
+      "mail": "Objet : Candidature — Régisseur·se son et lumière — Ville du Grau-du-Roi\n\nBonjour,\n\nJe suis [Prénom NOM], [année] à 3iS Avignon en Son, et je vous adresse ma candidature pour le poste de régisseur·se son et lumière de la Ville.\n\n[Écris ici une ou deux phrases sur la programmation culturelle du Grau-du-Roi ou sur la salle elle-même : un événement, un festival, ce qui te donne envie de travailler là plutôt qu'ailleurs. C'est la seule partie que tu dois écrire toi-même.]\n\nCôté technique : lecture et mise en œuvre des fiches techniques, câblage et exploitation de la chaîne audio d'une salle, conduite son en direct sur console numérique, retours et backline, plus la régie lumière et le travail avec les compagnies accueillies. J'ai l'habitude du montage et du démontage, du contrôle et de la maintenance du parc, et des horaires de soir et de week-end. Mes références : [lien de ton portfolio].\n\nSi mon niveau d'expérience ou mes habilitations ne correspondent pas encore à ce poste, un contrat d'apprentissage d'un an auprès de votre équipe technique est possible : une collectivité peut recruter un apprenti, le coût est largement pris en charge, et le rythme école/entreprise se cale sur votre saison. Mon école peut vous le détailler en quelques minutes.\n\nJe suis disponible à partir du [date] et reste à votre disposition. Merci pour votre lecture.\n\n[Prénom NOM] — [téléphone] — [email]"
+    },
+    {
       "id": "43eb15ca3b358197",
       "titre": "Monteur·se vidéo — studio de tournage et loueur de matériel",
       "entreprise": "Studio Canopy (Wissiz Production)",
@@ -729,6 +849,23 @@
       "resume": "Studio de jeu vidéo indépendant installé à Lille. Tu modélises environnements, objets et personnages conformément à la direction artistique, tu crées et optimises matériaux, textures et UV, et tu prépares les assets pour Unity avant de monter les scènes dans le moteur. Tu veilles à la qualité visuelle, tu anticipes les contraintes d'animation et tu contribues à améliorer les méthodes de production. CDD de 6 mois, sur site à Lille (métro Saint-Maurice Pellevoisin) ou en télétravail.",
       "alerte": "⚠️ Profil confirmé : l'annonce demande au moins trois ans d'expérience professionnelle de 3D artist en jeu vidéo. À regarder en sortie de cursus ou comme piste de bascule en alternance, pas pour une première expérience. ⚠️ Blender ou Maya et Unity sont exigés, avec l'autonomie de la modélisation jusqu'à l'intégration moteur et la maîtrise des contraintes du temps réel. ℹ️ CV, lettre, références et portfolio sont tous demandés : prépare-les avant d'envoyer. ℹ️ Annonce republiée le 19/12/2026, première parution le 15/11 : le poste est toujours ouvert mais cherche depuis un moment. ℹ️ Rémunération non précisée et date de début non annoncée : fais préciser les deux au premier échange. Lille est à environ 900 km d'Avignon, mais le télétravail est possible.",
       "mail": "Objet : Candidature — 3D Artist confirmé (CDD 6 mois), Ludogram\n\nBonjour,\n\nJe suis [Prénom NOM], [année] de la filière Animation 2D/3D à 3iS, campus d'Avignon. Je candidate à votre CDD de six mois de 3D artist à Lille, sur site ou en télétravail selon ce qui vous arrange.\n\n[Écris ici une phrase personnelle sur Ludogram : un de leurs jeux auquel tu as joué, un parti pris visuel du studio, ou ce qui t'intéresse dans le jeu vidéo indépendant plutôt que dans un gros studio. C'est la seule partie que personne d'autre ne peut écrire à ta place, et c'est elle qui fera la différence.]\n\nVous trouverez mon portfolio ici : [lien de ton portfolio]. J'y montre des environnements, des props et des personnages menés de la modélisation jusqu'à l'intégration : dépliage UV, textures et matériaux, optimisation du nombre de polygones et des textures pour le temps réel, puis montage des scènes dans Unity. Je travaille sous [Blender ou Maya] et [Substance Painter ou équivalent], et je sais anticiper les contraintes d'animation au moment du rig et du topology.\n\nSi la durée de six mois ne correspond pas exactement à votre besoin, le poste peut aussi se monter en contrat d'apprentissage : je resterais un an, ce qui couvre un cycle de production complet, le coût est très largement pris en charge pour le studio, et le rythme école/entreprise s'adapte à vos jalons. Mon école peut vous détailler le montage.\n\nJe suis disponible à partir du [date] et volontiers pour un test technique. Merci pour votre temps et votre attention.\n\n[Prénom NOM] — [téléphone] — [email]"
+    },
+    {
+      "id": "447b15ca3b3581cb",
+      "titre": "Stagiaire éditorial·e — documentaires et reportages",
+      "entreprise": "Golden Light Productions",
+      "ville": "Paris 9e (75)",
+      "region": "Région parisienne",
+      "filiere": [
+        "Production"
+      ],
+      "type": "stage",
+      "date": "2026-12-18",
+      "ajoutee": "2026-12-31",
+      "lien": "https://www.profilculture.com/annonce/stagiaire-editorial-production-audiovisuelle-503849.html",
+      "resume": "Société de production de documentaires et de reportages à Paris 9e. Au cœur du développement éditorial : enquête et rédaction de pitchs et de dossiers éditoriaux avec les réalisateurs et le producteur, puis mise en page de ces dossiers. Recherche d'archives et d'images avec le documentaliste. Demandes d'autorisations de tournage auprès des lieux et des institutions. Propositions d'idées de documentaires, repérages et accompagnement des réalisateurs en tournage. Création de visuels et de publications pour les réseaux. Début le 4 janvier 2027, 630 € par mois.",
+      "alerte": "⚠️ Date limite de candidature aujourd'hui (31/12/2026) et début dès le 4 janvier. Durée annoncée de 3 à 6 mois : vérifier qu'elle atteint bien 6 mois si ton cursus l'exige.",
+      "mail": "Objet : Candidature stage — Éditorial et production — Golden Light Productions\n\nBonjour,\n\nJe suis [Prénom NOM], étudiant·e en [année] à 3iS Avignon en Production, et je vous adresse ma candidature pour votre stage éditorial·e en production audiovisuelle.\n\n[Écris ici une ou deux phrases sur Golden Light Productions : un documentaire ou un reportage de leur catalogue, un sujet qu'ils traitent et qui te parle. Cite-le précisément — c'est la seule partie du mail qui ne peut venir que de toi.]\n\nCe que je peux prendre en charge dès le début : les recherches documentaires et d'archives, la rédaction et la mise en page de pitchs et de dossiers éditoriaux, les demandes d'autorisations de tournage, et l'organisation des repérages. Je suis aussi à l'aise sur les plannings de production et les contrats de cession. Mes travaux : [lien de ton portfolio].\n\nSi vous cherchez à inscrire le poste dans la durée, il peut aussi se faire en alternance : je reste un an dans l'équipe, le coût est largement pris en charge par votre OPCO, et le rythme école/entreprise s'adapte à vos périodes de développement et de tournage.\n\nJe suis disponible dès le [date] et joignable très vite si vous souhaitez échanger. Merci pour votre lecture.\n\n[Prénom NOM] — [téléphone] — [email]"
     },
     {
       "id": "446b15ca3b3581a4",
@@ -969,6 +1106,24 @@
       "resume": "Tu construis la playlist quotidienne des chaînes du groupe : programmation des émissions, placement des bandes-annonces dans la grille et ordonnancement de l'habillage antenne, en cohérence avec la ligne éditoriale. Tu commandes les éléments d'autopromotion et de marketing — brief, suivi de fabrication, validation des livrables. Tu minutes la journée avec le service programmation et tu gères les ajustements en temps réel et les changements de dernière minute. Stage de 6 mois à temps plein à partir du 1er février 2027, à Neuilly-sur-Seine.",
       "alerte": "ℹ️ Poste de programmation et de coordination d'antenne : tu travailles sur la grille et l'habillage, tu ne tournes pas et tu ne montes pas toi-même. À choisir pour ça. ⚠️ Niveau demandé Bac+3 à Bac+5 et une vraie connaissance des programmes TV : dis dans ton mail quelles chaînes et quelles cases de grille tu suis réellement. ℹ️ Les outils bureautiques et de planification sont attendus au quotidien, pas seulement cités. ℹ️ Aucune date limite affichée et prise de poste au 1er février 2027 : le poste partira au premier bon profil, écris sans attendre. ℹ️ La candidature passe par l'espace candidat ProfilCulture, qui renvoie au site de recrutement du groupe ; le modèle de mail ci-dessous te sert de message d'accompagnement.",
       "mail": "Objet : Candidature stage 6 mois — Assistant·e coordination antenne (février 2027)\n\nMadame, Monsieur,\n\nJe suis [Prénom NOM], étudiant·e en [année] de la filière Cinéma & Audiovisuel à 3iS, campus d'Avignon. Je candidate à votre stage d'assistant·e coordination antenne à Neuilly-sur-Seine, à partir du 1er février 2027, pour une durée de six mois conventionnés par mon école.\n\n[Écris ici une phrase personnelle sur le Groupe M6 : une chaîne du groupe que tu suis, une case de programmation ou un habillage antenne qui t'a marqué·e, et pourquoi. C'est la seule partie que personne d'autre ne peut écrire à ta place, et c'est elle qui fera la différence.]\n\nMa formation m'a familiarisé·e avec la chaîne de fabrication d'un programme, de la préparation à la diffusion, et avec les contraintes de minutage et de conformité qui s'y attachent. Je travaille de façon rigoureuse sur les plannings et les tableaux de suivi, et je sais tenir un brief jusqu'à la validation du livrable. Vous trouverez mes travaux ici : [lien de ton portfolio].\n\nSi la durée du stage posait question de votre côté, ce poste peut aussi être pourvu en contrat d'apprentissage : je resterais un an au lieu de six mois, le coût est très largement pris en charge pour l'entreprise, et le rythme école/entreprise s'adapte à vos périodes de forte activité. Mon école peut vous détailler le montage en quelques minutes.\n\nJe suis disponible à partir du [date] et je peux me rendre à Neuilly-sur-Seine pour un entretien quand vous le souhaitez. Je vous remercie de l'attention portée à ma candidature.\n\n[Prénom NOM] — [téléphone] — [email]"
+    },
+    {
+      "id": "447b15ca3b358181",
+      "titre": "Régisseur·se technique son, lumière et vidéo — événements et auditorium",
+      "entreprise": "Palais de la Porte Dorée",
+      "ville": "Paris 12e (75)",
+      "region": "Région parisienne",
+      "filiere": [
+        "Son",
+        "Cinéma & Audiovisuel"
+      ],
+      "type": "cdd",
+      "date": "2026-12-17",
+      "ajoutee": "2026-12-31",
+      "lien": "https://www.profilculture.com/annonce/regisseur-technique-503793.html",
+      "resume": "Établissement public du Palais de la Porte Dorée, avenue Daumesnil à Paris 12e. Régie son, lumière et vidéo des événements culturels de l'établissement : rencontres, conférences, séances de cinéma, spectacles. Préparation et mise en œuvre technique de ces événements, sécurité des installations, gestion du parc de matériel scénique et de sa maintenance. Encadrement des techniciens intermittents et suivi du prestataire technique. CDD de 3 ans à partir du 1er février 2027, ouvert aux titulaires et aux contractuels.",
+      "alerte": "⚠️ L'annonce demande 3 à 5 ans d'expérience sur un poste similaire : réservé aux profils déjà confirmés.",
+      "mail": "Objet : Candidature — Régisseur·se technique — Palais de la Porte Dorée\n\nBonjour,\n\nJe suis [Prénom NOM], [année] à 3iS Avignon en Son, et je vous adresse ma candidature pour le poste de régisseur·se technique de vos événements et de l'auditorium.\n\n[Écris ici une ou deux phrases sur le Palais de la Porte Dorée : une exposition, une rencontre, une programmation de l'auditorium que tu as suivie, et ce qui te donne envie d'y travailler. Cette phrase-là doit venir de toi.]\n\nCôté technique : conduite son en direct sur consoles numériques, câblage et exploitation de la chaîne audio d'une salle, retours et backline, plus la régie vidéo et la projection. J'ai l'habitude du montage et du démontage, de la maintenance du parc et du travail avec des équipes d'intermittents. Mes références : [lien de ton portfolio].\n\nJ'ai bien lu que l'annonce vise un profil de 3 à 5 ans d'expérience. Si mon parcours est encore trop court pour ce poste, sachez qu'un contrat d'alternance d'un an auprès de votre équipe technique est possible : le coût est largement pris en charge par votre OPCO et le rythme école/entreprise se cale sur votre programmation.\n\nJe suis disponible à partir du [date] et reste à votre disposition pour un échange. Merci pour votre lecture.\n\n[Prénom NOM] — [téléphone] — [email]"
     },
     {
       "id": "444b15ca3b3581b7",
@@ -1687,58 +1842,6 @@
       "resume": "Communication de la saison 2026/27 d'une compagnie de théâtre : animation des comptes Facebook, Instagram et LinkedIn et création des contenus qui vont avec — vidéos courtes, GIFs, mises en page print.\nTournage et montage sur les temps de répétition et de représentation, avec des déplacements dans les lieux d'accueil.\nMise à jour du site, référencement et envoi des newsletters.\nCollecte des contenus pour la brochure de saison et les flyers, en lien avec les services communication des salles partenaires.\nLe stage court de février à fin juillet 2027 et couvre le Festival d'Avignon 2027. Gratification 4,50 €/h.",
       "alerte": "⚠️ Poste surtout communication : la part vidéo (formats courts, montage) est une mission parmi d'autres, aux côtés du print, du site et des newsletters. À confirmer avant de s'engager si tu cherches du tournage à plein temps.",
       "mail": "Objet : Candidature — stage assistant·e de communication, février à juillet 2027\n\nMadame, Monsieur,\n\nJe suis [Prénom NOM], étudiant·e en [année] à 3iS Avignon, et je vous écris au sujet du stage d'assistant·e de communication que vous proposez de février à fin juillet 2027 à Cachan.\n\n[Écris ici une à deux phrases à toi sur la compagnie : un spectacle que tu as vu ou lu, ce que tu as remarqué de sa communication, ce qui t'intéresse dans son répertoire. C'est la seule partie que personne d'autre ne peut écrire à ta place — ne l'envoie pas sans l'avoir remplie.]\n\nCe que demande le poste correspond à ce que je pratique : tourner et monter des formats courts pour les réseaux, tenir un planning de publication, suivre les éléments d'une saison jusqu'à la mise en page, et travailler avec les équipes de communication des lieux d'accueil. Vous trouverez mes travaux ici : [lien de ton portfolio].\n\nJe me permets d'ajouter une piste. Si l'expérience est concluante, ce stage peut se prolonger en contrat d'alternance : la personne reste alors un an dans la compagnie et prend en autonomie la communication de la saison, le coût pour la structure est largement pris en charge par les aides à l'apprentissage et l'OPCO, et le rythme école/entreprise s'adapte à votre calendrier, Festival d'Avignon compris. Mon école accompagne le montage du dossier.\n\nJe suis disponible à partir du [date] et joignable quand vous le souhaitez.\n\n[Prénom NOM] — [téléphone] — [email]"
-    },
-    {
-      "id": "433b15ca3b35819e",
-      "titre": "Monteur·se — films de marque et habillage, société de production",
-      "entreprise": "The Filmaker Family",
-      "ville": "Paris 20e (75)",
-      "region": "Région parisienne",
-      "filiere": [
-        "VFX & Post-production",
-        "Cinéma & Audiovisuel"
-      ],
-      "type": "stage",
-      "date": "2026-12-09",
-      "ajoutee": "2026-12-11",
-      "lien": "https://www.profilculture.com/annonce/monteur-production-audiovisuelle-503302.html",
-      "resume": "Montage de films de la première version au rendu final, sur Premiere Pro et After Effects.\nIntégration des éléments graphiques, étalonnage et mixage son, organisation des fichiers et des projets.\nTravail direct avec les réalisateurs, les chefs de projet et les motion designers sur la narration visuelle.\nStage conventionné de 6 mois à partir du 4 janvier 2027, Paris 20e, 4,50 €/h.\nNiveau Bac+2 à Bac+5 en cinéma, audiovisuel ou montage ; DaVinci Resolve et la suite Adobe sont des plus.",
-      "alerte": "⚠️ L'annonce demande une expérience professionnelle de montage déjà faite, et seules les candidatures accompagnées d'une convention de stage sont examinées.",
-      "mail": "Objet : Candidature — stage monteur·se, à partir du 4 janvier 2027\n\nMadame, Monsieur,\n\nJe suis [Prénom NOM], étudiant·e en [année] en montage et post-production à 3iS Avignon, et je postule au stage conventionné de monteur·se que vous ouvrez le 4 janvier 2027. Ma convention de stage peut être établie par l'école dès votre accord.\n\n[Écris ici une à deux phrases à toi sur The Filmaker Family : un film de la société que tu as vu, un parti pris de montage ou d'habillage qui t'a marqué, ce que tu veux apprendre chez eux. C'est la seule partie que personne d'autre ne peut écrire à ta place — ne l'envoie pas sans l'avoir remplie.]\n\nJe travaille en Premiere Pro au quotidien, avec After Effects pour l'habillage et les titrages, et DaVinci Resolve pour l'étalonnage. J'ai l'habitude de tenir un projet propre de bout en bout : dérushage, structure de séquences, conformation, gestion des médias et exports aux bons formats. Le mixage son fait partie de ma formation, et je sais reprendre les retours d'un réalisateur sans casser le montage. Mes travaux sont ici : [lien de ton portfolio].\n\nUne piste, si l'expérience vous convient : ce stage peut se prolonger en contrat d'alternance. La personne reste alors un an au montage, prend en charge ses propres projets et devient vraiment rentable sur la saison ; le coût pour la société est largement pris en charge par les aides à l'apprentissage et l'OPCO, et le rythme école/entreprise s'adapte à vos périodes de charge. Mon école accompagne le montage du dossier.\n\nJe suis disponible à partir du [date] et joignable quand vous le souhaitez.\n\n[Prénom NOM] — [téléphone] — [email]"
-    },
-    {
-      "id": "432b15ca3b358111",
-      "titre": "Assistant·e de production et développement — lecture de scénarios et comité de lecture",
-      "entreprise": "Pathé Films",
-      "ville": "Paris 9e (75)",
-      "region": "Région parisienne",
-      "filiere": [
-        "Production"
-      ],
-      "type": "stage",
-      "date": "2026-12-09",
-      "ajoutee": "2026-12-10",
-      "lien": "https://www.profilculture.com/annonce/assistant-production-amp-developpement-503276.html",
-      "resume": "Poste au pôle production et développement de Pathé Films, sur la partie amont de la fabrication d'un film : lire les scénarios reçus et en rédiger des fiches de lecture argumentées, tenir le tableau de suivi des projets entrants et le vivier de lecteurs. Le stage comprend aussi la recherche de sujets et de projets en développement — repérage de consultants, d'auteurs, de réalisateurs et de comédiens possibles — et la comparaison des différentes versions d'un scénario. L'assistant·e participe au comité de lecture hebdomadaire et finit par l'animer, prépare les documents de présentation et assiste ponctuellement aux rendez-vous avec les producteurs et les auteurs. S'y ajoute l'entretien des outils artistiques, dont la base de talents, et une veille sur les profils émergents et les tendances du secteur.",
-      "alerte": "⚠️ Niveau demandé : Bac+4 ou Bac+5. À viser en 4e ou 5e année, pas avant. ⚠️ Poste de développement éditorial, pas de plateau : on y lit, on écrit et on analyse. Aucune mission de tournage, de montage ni de technique — à choisir en connaissance de cause. ℹ️ La sélection comprend un entretien en présentiel puis la rédaction d'une fiche de lecture : prépare-toi à être évalué·e sur ta plume. ℹ️ Candidature via l'espace candidat ProfilCulture ; le modèle de mail ci-dessous te sert de message d'accompagnement.",
-      "mail": "Objet : Candidature stage — Assistant·e de production et développement\n\nMadame, Monsieur,\n\nJe suis [Prénom NOM], étudiant·e en [année] en Production à 3iS, l'Institut International de l'Image et du Son, campus d'Avignon. Je recherche un stage de six mois à partir du [date], et votre poste d'assistant·e de production et développement correspond à la partie du métier vers laquelle je veux aller.\n\n[Écris ici, en deux ou trois phrases, ce qui t'attire précisément dans le travail de développement chez Pathé Films : un film de leur catalogue qui t'a marqué·e, le type d'écriture que tu aimes défendre, ou ce que tu cherches à apprendre au contact d'un comité de lecture. C'est la seule partie du mail que personne ne peut écrire à ta place.]\n\nSur le fond du poste, la lecture et l'analyse de scénarios sont la part du métier qui me tient le plus : je sais défendre un avis par écrit, repérer ce qui tient ou non dans une structure, et comparer deux versions d'un texte sans me perdre. Ma formation m'a aussi mis les mains dans l'administratif de production — plannings de développement, contrats de cession et d'auteur, dossiers de financement, suivi des échéances — donc je peux être utile sur les outils de suivi et la base de talents dès les premières semaines.\n\nUn point qui peut vous intéresser : ce poste peut aussi se faire en alternance plutôt qu'en stage. Je reste alors un an dans l'équipe au lieu de six mois, ce qui change tout sur un cycle de développement ; le coût pour Pathé Films est largement pris en charge par les aides à l'apprentissage et par l'OPCO ; et le rythme école/entreprise s'adapte à vos périodes de forte activité. Mon école peut vous détailler le montage en quelques minutes si vous le souhaitez.\n\nMon CV est joint, et je peux vous envoyer une fiche de lecture récente comme échantillon. Je suis disponible pour un entretien quand vous le voulez. [lien de ton portfolio]\n\nBien cordialement,\n\n[Prénom NOM] — [téléphone] — [email]"
-    },
-    {
-      "id": "432b15ca3b3581a2",
-      "titre": "Chargé·e de communication digitale et webmastering — plateforme de mécénat culturel",
-      "entreprise": "Proarti",
-      "ville": "Paris 18e (75)",
-      "region": "Région parisienne",
-      "filiere": [
-        "Autre"
-      ],
-      "type": "alternance",
-      "date": "2026-12-09",
-      "ajoutee": "2026-12-10",
-      "lien": "https://www.profilculture.com/annonce/charge-communication-digitale-webmastering-503270.html",
-      "resume": "Proarti est une plateforme de financement participatif et de mécénat dédiée à la culture, qui accompagne des projets de spectacle vivant et d'audiovisuel. L'alternant·e s'occupe pour moitié du webmastering et de l'éditorial du site : création et mise à jour d'articles, d'actualités et de pages sous WordPress et Elementor, et publication de contenus dont des vidéos. L'autre moitié couvre la communication auprès des donateurs et des mécènes (newsletters, emailings, animation des réseaux sociaux), le marketing digital (acquisition, SEO et SEA, analyse des statistiques) et l'événementiel, dont l'organisation de l'événement « Mécéner dans la culture ». S'y ajoute l'accueil des porteurs de projets et l'instruction de leurs collectes. Les notions de montage de films courts sont explicitement appréciées : c'est par là qu'un profil 3iS apporte de la valeur sur ce poste.",
-      "alerte": "⚠️ Poste à dominante communication digitale et webmastering : le volet vidéo est réel mais secondaire, et WordPress occupe une grosse partie du temps. À viser si la communication t'intéresse vraiment, pas comme un poste technique. ⚠️ Les entretiens commencent le 14 décembre 2026 : candidate tout de suite, aucune date limite n'est annoncée mais le recrutement est déjà lancé. ℹ️ La candidature passe par l'espace candidat ProfilCulture — le modèle de mail ci-dessous te sert de message d'accompagnement.",
-      "mail": "Objet : Candidature alternance — Chargé·e de communication digitale et webmastering\n\nMadame, Monsieur,\n\nJe suis [Prénom NOM], étudiant·e en [année] à 3iS, l'Institut International de l'Image et du Son, sur le campus d'Avignon. Je recherche une alternance de 8 à 12 mois à partir du [date], et votre poste de chargé·e de communication digitale et webmastering correspond précisément à ce que je veux construire.\n\n[Écris ici, en deux ou trois phrases, ce qui t'intéresse concrètement chez Proarti : un projet que tu as vu passer sur la plateforme, un domaine culturel que tu suis, ou ta raison personnelle de t'intéresser au mécénat participatif. C'est la seule partie du mail que personne d'autre ne peut écrire à ta place — ne la saute pas.]\n\nSur la production de contenus, je suis autonome du tournage à la livraison sur des formats courts : dérushage, montage rythmé, sous-titrage et export aux formats de chaque réseau. Je travaille sur Premiere Pro et After Effects, et je sais décliner un même tournage en plusieurs versions selon la plateforme — ce qui est utile quand il faut alimenter un site, une newsletter et des réseaux avec les mêmes rushes.\n\nSur la partie éditoriale et web, [complète avec ton niveau réel : WordPress, rédaction d'articles, newsletters, animation de comptes — reste honnête, c'est un poste où tu apprendras aussi].\n\nVous trouverez mes travaux ici : [lien de ton portfolio]. Mon CV est joint à ce message, et je suis disponible pour un entretien dès que vous le souhaitez, sur place ou à distance.\n\nBien cordialement,\n\n[Prénom NOM] — [téléphone] — [email]"
     },
     {
       "id": "431b15ca3b358121",
